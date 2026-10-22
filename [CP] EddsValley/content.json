@@ -266,6 +266,11 @@
       "FromFile": "assets/dialogue/Tord_movie.json"
       },
       {
+         "LogName":"Tord - Quest",
+         "Action":"Include",
+         "FromFile":"assets/quests/Tord_Quests.json"
+      },
+      {
          "LogName":"Spring Map (default)",
          "Action":"EditMap",
          "Target":"Maps/EddsWorld_Eddsworld_Village",

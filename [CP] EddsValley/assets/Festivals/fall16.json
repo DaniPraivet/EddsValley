@@ -72,12 +72,12 @@
             ]
         },
         {
-            "LogName": "Tord Stardew Valley Fair Dialogue - POR HACER",
+            "LogName": "Tord Stardew Valley Fair Dialogue",
             "Action": "EditData",
             "Target": "Data/Festivals/fall16",
             "Entries": {
-                "Tord": "Madre mía, cuánta gente hay…$2#Pero al menos hay menos niños gritones por aqui.$1",
-                "Tord_spouse": "No soy muy fan de las multitudes, @.$1#$b#Demasiado ruido, demasiada gente.$1#$b#Pero venir contigo lo hace bastante más soportable.$1#$b#Supongo que así hasta me gusta un poco.$1"
+                "Tord": "Hay un juego de puntería con tirachinas.$1#$b#Por fin algo que se parece a un arma.$1#$b#Ni se te ocurra apostar contra mí.$3",
+                "Tord_spouse": "Voy a ganar algo para ti en el puesto de puntería, @.$1#$b#Y si fallo, no se lo cuentes a nadie.$3#$b#Sobre todo a Tom.$2"
             }
         }
     ]

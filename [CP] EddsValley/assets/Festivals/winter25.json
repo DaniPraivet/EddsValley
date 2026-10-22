@@ -63,7 +63,7 @@
                   "Entries",
                   "Set-Up_additionalCharacters"
                ],
-               "Value":"Tord 30 54 0",
+               "Value":"Tord 30 52 0",
                "Delimiter":"/"
             },
             {
@@ -79,9 +79,9 @@
                "Operation":"Append",
                "Target":[
                   "Entries",
-                  "Set-Up_additionalCharacters_y2"
+                  "MainEvent_additionalCharacters"
                ],
-               "Value":"Tord 24 57 3",
+               "Value":"Tord 31 57 3",
                "Delimiter":"/"
             },
             {
@@ -90,7 +90,7 @@
                   "Entries",
                   "MainEvent_additionalCharacters_y2"
                ],
-               "Value":"Tord 27 67 0",
+               "Value":"Tord 28 70 0",
                "Delimiter":"/"
             }
          ]

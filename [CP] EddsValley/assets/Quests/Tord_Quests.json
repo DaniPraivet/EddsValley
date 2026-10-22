@@ -1,0 +1,36 @@
+{
+   "Changes": [
+      {
+         "LogName": "Tord - Quest Data",
+         "Action": "EditData",
+         "Target": "Data/Quests",
+         "Entries": {
+            "EddsWorld_Tord_BombaCereza": "ItemDelivery/Fuegos artificiales/Tord necesita una bomba cereza para una «prueba de campo». No ha querido darte más detalles, lo cual es sospechoso./Llévale una bomba cereza a Tord./Tord (O)286/-1/500/-1/true/Perfecto.$1#$b#Con esto la prueba de campo será memorable.$1#$b#Y no, no es para nadie en concreto.$0#$b#Pero si ves a Edd cerca de la cocina, avísame.$1"
+         }
+      },
+      {
+         "LogName": "Tord - Quest Mail",
+         "Action": "EditData",
+         "Target": "Data/Mail",
+         "Entries": {
+            "EddsWorld_Tord_BombaCereza_Mail": "@,^Necesito algo con un poco de explosión. Nada serio.^Una bomba cereza. Una sola. Y ni una palabra a Tom, ¿entendido?^Te lo compensaré. Y si no, ya se me ocurrirá algo.^   -Tord%item quest EddsWorld_Tord_BombaCereza %%[#]Un favor de Tord"
+         }
+      },
+      {
+         "LogName": "Tord - Quest Trigger",
+         "Action": "EditData",
+         "Target": "Data/TriggerActions",
+         "Entries": {
+            "EddsWorld_Tord_BombaCereza_Trigger": {
+               "Id": "EddsWorld_Tord_BombaCereza_Trigger",
+               "Trigger": "DayStarted",
+               "Condition": "PLAYER_HEARTS Current Tord 2",
+               "Actions": [
+                  "AddMail Current EddsWorld_Tord_BombaCereza_Mail Tomorrow"
+               ],
+               "MarkActionApplied": true
+            }
+         }
+      }
+   ]
+}
