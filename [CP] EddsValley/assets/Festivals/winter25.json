@@ -1,45 +1,108 @@
 {
-    "Changes": [
-        {
-            
-            "LogName": "Tom Feast of the Winter Star",
-            "Action": "EditData",
-            "Target": "Data/Festivals/winter25",
-            "TextOperations": [
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters"],
-                    "Value": "Tom 26 54 2",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters_y2"],
-                    "Value": "Tom 34 61 2",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters_y2"],
-                    "Value": "Tom 20 57 1",
-                    "Delimiter": "/"
-                },
-                {                    
-                    "Operation": "Append",
-                    "Target": ["Entries", "MainEvent_additionalCharacters_y2"],
-                    "Value": "Tom 23 67 2",
-                    "Delimiter": "/"
-                }
-            ]
-        },
-        {
-            "LogName": "Tom Feast of the Winter Star Dialogue",
-            "Action": "EditData",
-            "Target": "Data/Festivals/winter25",
-            "Entries": {
-                "Tom": "Hay demasiada comida para un solo salón.$0#$b#Y demasiada gente fingiendo que no quiere repetir.$1",
-                "Tom_spouse": "Nunca fui muy fan de estas celebraciones.$7#$b#Pero ahora tienen sentido.$1#$b#Casa, calor, comida…$1#$b#Y tú.$1"
+   "Changes":[
+      {
+         "LogName":"Tom Feast of the Winter Star",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter25",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters"
+               ],
+               "Value":"Tom 26 54 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tom 34 61 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tom 20 57 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters_y2"
+               ],
+               "Value":"Tom 23 67 2",
+               "Delimiter":"/"
             }
-        }
-    ]
+         ]
+      },
+      {
+         "LogName":"Tom Feast of the Winter Star Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter25",
+         "Entries":{
+            "Tom":"Hay demasiada comida para un solo salón.$0#$b#Y demasiada gente fingiendo que no quiere repetir.$1",
+            "Tom_spouse":"Nunca fui muy fan de estas celebraciones.$7#$b#Pero ahora tienen sentido.$1#$b#Casa, calor, comida…$1#$b#Y tú.$1"
+         }
+      },
+      {
+         "LogName":"Tord Feast of the Winter Star",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter25",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters"
+               ],
+               "Value":"Tord 30 54 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tord 38 61 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tord 24 57 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters_y2"
+               ],
+               "Value":"Tord 27 67 0",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Tord Feast of the Winter Star Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter25",
+         "Entries":{
+            "Tord":"Demasiados regalos, demasiada gente sonriendo forzadamente.$0#$b#Al menos la comida está bien.$1",
+            "Tord_spouse":"No se me da bien esto de los regalos.$3#$b#Pero tenerte cerca ya es suficiente regalo por hoy.$4"
+         }
+      }
+   ]
 }

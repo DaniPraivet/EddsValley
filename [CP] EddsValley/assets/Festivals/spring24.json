@@ -1,44 +1,108 @@
 {
-    "Changes": [
-        {
-            "LogName": "Tom Flower Festival",
-            "Action": "EditData",
-            "Target": "Data/Festivals/spring24",
-            "TextOperations": [
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters"],
-                    "Value": "Tom 6 33 0",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "MainEvent_additionalCharacters"],
-                    "Value": "Tom 5 30 1",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters_y2"],
-                    "Value": "Tom 10 42 2",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "MainEvent_additionalCharacters_y2"],
-                    "Value": "Tom 10 32 0",
-                    "Delimiter": "/"
-                }
-            ]
-        },
-        {
-            "LogName": "Tom Flower Festival Dialogue",
-            "Action": "EditData",
-            "Target": "Data/Festivals/spring24",
-            "Entries": {
-                "Tom": "Las flores son bonitas, supongo...$1#Aunque no entiendo muy bien para qué sirven.$0",
-                "Tom_spouse": "¿Qué flores prefieres? No es por nada en específico, pero tú dímelo aun así..$4"
+   "Changes":[
+      {
+         "LogName":"Tom Flower Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring24",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters"
+               ],
+               "Value":"Tom 6 33 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters"
+               ],
+               "Value":"Tom 5 30 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tom 10 42 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters_y2"
+               ],
+               "Value":"Tom 10 32 0",
+               "Delimiter":"/"
             }
-        }
-    ]
+         ]
+      },
+      {
+         "LogName":"Tom Flower Festival Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring24",
+         "Entries":{
+            "Tom":"Las flores son bonitas, supongo...$1#Aunque no entiendo muy bien para qué sirven.$0",
+            "Tom_spouse":"¿Qué flores prefieres? No es por nada en específico, pero tú dímelo aun así..$4"
+         }
+      },
+      {
+         "LogName":"Tord Flower Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring24",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters"
+               ],
+               "Value":"Tord 9 33 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters"
+               ],
+               "Value":"Tord 8 30 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tord 13 42 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters_y2"
+               ],
+               "Value":"Tord 13 32 2",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Tord Flower Festival Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring24",
+         "Entries":{
+            "Tord":"Flores por todas partes... y gente actuando como si nunca hubieran visto un pétalo.$1#$b#Aunque, si me lo preguntas, hay cosas mucho más bonitas para mirar aquí.$3",
+            "Tord_spouse":"No necesito flores para saber lo que quiero mirar hoy.$4#$b#Ven aquí un momento, @.$4"
+         }
+      }
+   ]
 }
