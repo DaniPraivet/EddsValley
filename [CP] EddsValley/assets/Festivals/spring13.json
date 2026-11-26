@@ -1,44 +1,108 @@
 {
-    "Changes": [
-        {
-            "LogName": "Tom Egg Festival",
-            "Action": "EditData",
-            "Target": "Data/Festivals/spring13",
-            "TextOperations": [
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters"],
-                    "Value": "Tom 18 59 3",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "MainEvent_additionalCharacters"],
-                    "Value": "Tom 36 64 3",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters_y2"],
-                    "Value": "Tom 32 79 2",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "MainEvent_additionalCharacters_y2"],
-                    "Value": "Tom 24 73 0",
-                    "Delimiter": "/"
-                }
-            ]
-        },
-        {
-            "LogName": "Tom Egg Festival Dialogue",
-            "Action": "EditData",
-            "Target": "Data/Festivals/spring13",
-            "Entries": {
-                "Tom": "¿Cómo estás, @? No quiero competir con los niños por unos huevos, pero sé de alguien que está más que encantado.$1",
-                "Tom_spouse": "La última vez no quería competir.$1#Quizás este año cambio de opinión.$1"
+   "Changes":[
+      {
+         "LogName":"Tom Egg Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring13",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters"
+               ],
+               "Value":"Tom 18 59 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters"
+               ],
+               "Value":"Tom 36 64 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tom 32 79 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters_y2"
+               ],
+               "Value":"Tom 24 73 0",
+               "Delimiter":"/"
             }
-        }
-    ]
+         ]
+      },
+      {
+         "LogName":"Tom Egg Festival Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring13",
+         "Entries":{
+            "Tom":"¿Cómo estás, @? No quiero competir con los niños por unos huevos, pero sé de alguien que está más que encantado.$1",
+            "Tom_spouse":"La última vez no quería competir.$1#Quizás este año cambio de opinión.$1"
+         }
+      },
+      {
+         "LogName":"Tord Egg Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring13",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters"
+               ],
+               "Value":"Tord 22 58 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters"
+               ],
+               "Value":"Tord 40 63 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tord 28 78 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters_y2"
+               ],
+               "Value":"Tord 20 72 2",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Tord Egg Festival Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring13",
+         "Entries":{
+            "Tord":"Buscar huevos escondidos por el pueblo...$1#$b#Vaya idea más absurda para pasar un día.$0#$b#Aunque no voy a decir que no si veo alguno interesante antes que Matt.$1",
+            "Tord_spouse":"Podríamos hacer una competencia aparte, solo entre nosotros.$1#$b#Sin niños, sin normas.$4"
+         }
+      }
+   ]
 }

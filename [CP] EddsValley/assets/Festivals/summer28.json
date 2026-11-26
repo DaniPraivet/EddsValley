@@ -1,44 +1,108 @@
 {
-    "Changes": [
-        {
-            "LogName": "Tom Dance of the Moonlight Jellies",
-            "Action": "EditData",
-            "Target": "Data/Festivals/summer28",
-            "TextOperations": [
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters"],
-                    "Value": "Tom 88 35 3",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "MainEvent_additionalCharacters"],
-                    "Value": "Tom 13 35 1",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "Set-Up_additionalCharacters_y2"],
-                    "Value": "Tom 38 24 0",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": ["Entries", "MainEvent_additionalCharacters_y2"],
-                    "Value": "Tom 11 31 1",
-                    "Delimiter": "/"
-                }
-            ]
-        },
-        {
-            "LogName": "Tom Dance of the Moonlight Jellies Dialogue",
-            "Action": "EditData",
-            "Target": "Data/Festivals/summer28",
-            "Entries": {
-                "Tom": "Ver las medusas flotar se me hace raro. Es como si me hipnotizaran.$1",
-                "Tom_spouse": "Su brillo es precioso.$1#Como tus ojos.$4#¿Qué pasa? A veces soy cariñoso, aunque creas que no.$1"
+   "Changes":[
+      {
+         "LogName":"Tom Dance of the Moonlight Jellies",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer28",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters"
+               ],
+               "Value":"Tom 88 35 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters"
+               ],
+               "Value":"Tom 13 35 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tom 38 24 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters_y2"
+               ],
+               "Value":"Tom 11 31 1",
+               "Delimiter":"/"
             }
-        }
-    ]
+         ]
+      },
+      {
+         "LogName":"Tom Dance of the Moonlight Jellies Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer28",
+         "Entries":{
+            "Tom":"Ver las medusas flotar se me hace raro. Es como si me hipnotizaran.$1",
+            "Tom_spouse":"Su brillo es precioso.$1#Como tus ojos.$4#¿Qué pasa? A veces soy cariñoso, aunque creas que no.$1"
+         }
+      },
+      {
+         "LogName":"Tord Dance of the Moonlight Jellies",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer28",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters"
+               ],
+               "Value":"Tord 84 35 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters"
+               ],
+               "Value":"Tord 17 35 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "Set-Up_additionalCharacters_y2"
+               ],
+               "Value":"Tord 42 24 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":[
+                  "Entries",
+                  "MainEvent_additionalCharacters_y2"
+               ],
+               "Value":"Tord 15 31 3",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Tord Dance of the Moonlight Jellies Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer28",
+         "Entries":{
+            "Tord":"Al menos de noche el calor da un respiro.$1#$b#Las medusas brillando no está mal, lo admito.$0",
+            "Tord_spouse":"Vale, quizás el verano tiene un par de cosas rescatables.$1#$b#Esta vista siendo una de ellas... contigo al lado, claro.$4"
+         }
+      }
+   ]
 }

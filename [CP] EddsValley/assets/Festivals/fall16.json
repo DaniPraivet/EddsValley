@@ -72,12 +72,17 @@
             ]
         },
         {
-            "LogName": "Tord Stardew Valley Fair Dialogue - POR HACER",
+            "LogName": "Tord Stardew Valley Fair Dialogue",
             "Action": "EditData",
             "Target": "Data/Festivals/fall16",
             "Entries": {
+<<<<<<< HEAD
                 "Tord": "Una feria con competiciones, premios y juegos. Por fin un evento que merece la pena.$1#$b#Voy a intentar ganar en todo lo que pueda.$2",
                 "Tord_spouse": "Quiero que veas cómo se hace. Llevo un rato practicando y no pienso perder contra cualquiera que se acerque a esta feria.$1#$b#Bueno, contigo podría hacer una excepción. Quizá.$4"
+=======
+                "Tord": "Hay un juego de puntería con tirachinas.$1#$b#Por fin algo que se parece a un arma.$1#$b#Ni se te ocurra apostar contra mí.$3",
+                "Tord_spouse": "Voy a ganar algo para ti en el puesto de puntería, @.$1#$b#Y si fallo, no se lo cuentes a nadie.$3#$b#Sobre todo a Tom.$2"
+>>>>>>> 09287eacc85d67eb62ccca201c5664994b7ddefb
             }
         }
     ]

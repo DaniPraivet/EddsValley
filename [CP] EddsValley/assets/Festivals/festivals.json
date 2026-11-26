@@ -95,6 +95,96 @@
                 "Tom": "Último día, por fin.$1#$b#No estuvo tan mal… pero tampoco lo voy a extrañar.$1",
                 "Tom_spouse": "Último día.$1#$b#Un poco de pena, en realidad.$1#$b#No por el mercado…$1#$b#Sino porque estos momentos contigo se pasan rápido.$1"
             }
+        },
+        {
+            "LogName": "Tord Desert Festival Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring15",
+            "Entries": {
+                "Tord": "Arena por todas partes.$2#$b#Se mete en cada rendija, en cada mecanismo… y en cada pensamiento.$3#$b#Si algo se atasca hoy, ya sé a quién culpar: al desierto.$1",
+                "Tord_spouse": "Este calor es una tortura, @.$2#$b#Pero tú sudando a mi lado, y yo sin quejarme tanto…$4#$b#Casi suena bien.$1"
+            }
+        },
+        {
+            "LogName": "Tord Desert Festival 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring16",
+            "Entries": {
+                "Tord": "Ayer alguien me preguntó si el desierto me parecía bonito.$0#$b#Le dije que sí, siempre que lo mire desde la sombra con algo frío en la mano.$1#$b#No volvió a hablarme.$3",
+                "Tord_spouse": "Ven, @. El primero que encuentre sombra se queda con ella.$1#$b#Y si la encuentro yo, tú te vienes conmigo.$4"
+            }
+        },
+        {
+            "LogName": "Tord Desert Festival 3 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring17",
+            "Entries": {
+                "Tord": "Dicen que Tom esperaba verme pincharme con un cactus.$3#$b#Qué detalle.$2#$b#Pues no pienso darle ese gusto.$1",
+                "Tord_spouse": "Último día.$0#$b#Si quieres llevarte un recuerdo, hay muchos puestos.$1#$b#Y no, no hablo del camello.$4"
+            }
+        },
+        {
+            "LogName": "Tord Trout Derby Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/summer20",
+            "Entries": {
+                "Tord": "Pescar en pleno verano.$2#$b#Si alguien gana hoy con una caña de principiante, me retiro.$3#$b#La próxima vez traigo algo con más pólvora que una caña.$1",
+                "Tord_spouse": "Si pesco algo grande hoy, es tuyo, @.$1#$b#Si pesco algo pequeño, también.$0#$b#El calor me lo quedo yo, para quejarme.$2"
+            }
+        },
+        {
+            "LogName": "Tord Trout Derby 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/summer21",
+            "Entries": {
+                "Tord": "Segundo día y la trucha sigue sin picar.$3#$b#Quizá debería hacer lo que haría cualquier persona razonable.$0#$b#Pescar con ingenio.$1#$b#Y con un poco de ingeniería.$1",
+                "Tord_spouse": "Quédate cerca, @.$1#$b#Con este calor necesito a alguien que me eche agua… o que me haga olvidarme del calor.$4#$b#Elige.$1"
+            }
+        },
+        {
+            "LogName": "Tord SquidFest Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter12",
+            "Entries": {
+                "Tord": "Calamares, frío y gente lanzando cosas al agua.$0#$b#Hoy sí que me siento en casa.$1#$b#Mejor que el verano, desde luego.$1",
+                "Tord_spouse": "Hace frío, pero me concentro mejor.$1#$b#Eso sí, si te acercas más quizá no pueda concentrarme en nada.$4#$b#Haz lo que quieras con esa información.$1"
+            }
+        },
+        {
+            "LogName": "Tord SquidFest 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter13",
+            "Entries": {
+                "Tord": "Pescar calamares en invierno.$0#$b#Odio el verano, y esto es justo lo contrario: frío, tranquilo y sin sudar.$1#$b#Si Matt se cae al agua, le tiraré una cuerda.$0#$b#Eventualmente.$1",
+                "Tord_spouse": "Dicen que patinar en pareja da buena suerte.$1#$b#Yo no creo en la suerte.$0#$b#Pero sí en agarrarte para que no te caigas.$4"
+            }
+        },
+        {
+            "LogName": "Tord Night Market Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter15",
+            "Entries": {
+                "Tord": "Un mercado nocturno.$0#$b#Luces, humo, tratos poco claros…$1#$b#Esto sí es mi ambiente.$1#$b#Vigila la cartera. Aquí hay gente con casi tanto talento como yo.$1",
+                "Tord_spouse": "Vamos a dar una vuelta tú y yo, @.$1#$b#Si ves algo que te guste, lo compro.$0#$b#Y si alguien se me adelanta… ya veremos cómo lo recupero.$1"
+            }
+        },
+        {
+            "LogName": "Tord Night Market 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter16",
+            "Entries": {
+                "Tord": "He encontrado un puesto lleno de piezas sueltas y herramientas viejas.$0#$b#Con esto podría montar algo muy interesante.$1#$b#Pagaría lo que fuera. Bueno, casi lo que fuera.$3",
+                "Tord_spouse": "Un puesto vendía armas decorativas.$0#$b#Decorativas.$2#$b#Si no sirven para nada, no me interesan.$3#$b#Tú, en cambio, sí me interesas.$4"
+            }
+        },
+        {
+            "LogName": "Tord Night Market 3 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter17",
+            "Entries": {
+                "Tord": "Último día.$0#$b#Compro lo que me falta antes de que cierren.$1#$b#Y luego me fumo uno tranquilo cerca del mar, sin que Edd me dé la lata con el humo.$3",
+                "Tord_spouse": "Se acaba el mercado.$0#$b#Pero la noche no.$4#$b#Anda, @, que nos queda todo el camino de vuelta a casa.$1"
+            }
         }
     ]
 }
