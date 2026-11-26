@@ -36,8 +36,8 @@
             "Action": "EditData",
             "Target": "Data/Festivals/summer11",
             "Entries": {
-                "Tom": "Qué pocas ganas de hablar con la gente.$0# Bueno, al menos Abigail me entiende.$1",   
-                "Tom_spouse": "Un año de estos alguien pondrá algo asqueroso en la sopa y nos tendremos que hacer los sorprendidos de que sepa horrible.$1"
+                "Tom": "El gobernador viene todos los años y seguimos teniendo que fingir que su opinión sobre una sopa es importante.$0#$b#Al menos el evento es entretenido.$1",   
+                "Tom_spouse": "¿Has probado la sopa? Si está buena, perfecto. Si está horrible, siempre podemos irnos a casa y pedir otra cosa.$1"
             }
         }
     ]

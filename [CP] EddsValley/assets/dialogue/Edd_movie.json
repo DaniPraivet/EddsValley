@@ -1,0 +1,236 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/MoviesReactions",
+      "Entries": {
+        "Edd": {
+          "NPCName": "Edd",
+          "Reactions": [
+            {
+              "Tag": "*",
+              "Response": "dislike",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Hacía tiempo que no venía al cine. Me gusta que hayan traído películas nuevas al valle.$1#$b#A ver qué tal está esta.$0"
+                },
+                "DuringMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "(Edd está bastante atento a la pantalla. De vez en cuando se acomoda en el asiento.)$0"
+                },
+                "AfterMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "¡Ha estado bien! No me esperaba ese final.$1#$b#Creo que me ha gustado más de lo que pensaba.$0"
+                }
+              },
+              "Id": "reaction_0"
+            },
+            {
+              "Tag": "spring_movie_0",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "He oído hablar bastante de esta película. Espero que esté a la altura de las expectativas.$1"
+                },
+                "DuringMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "¡Espera, espera! ¿Eso acaba de pasar de verdad?$7#$b#Vale, ahora sí que quiero saber cómo termina.$1"
+                },
+                "AfterMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "¡Ha sido bastante entretenida! Aunque creo que hay un par de cosas que tendré que pensar un poco.$1"
+                }
+              },
+              "Id": "reaction_1"
+            },
+            {
+              "Tag": "family",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Me gustan las películas que puede ver todo el mundo. A veces no hace falta una historia complicada para pasar un buen rato.$1"
+                },
+                "DuringMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "(Edd sigue la película con una sonrisa, reaccionando de vez en cuando a las escenas más divertidas.)$1"
+                },
+                "AfterMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "¡Me ha gustado! Tiene ese tipo de historias que te dejan de buen humor cuando sales de la sala.$1"
+                }
+              },
+              "Id": "reaction_2"
+            },
+            {
+              "Tag": "comedy",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Espero que sea buena. Últimamente me vendría bien reírme un rato, anque no soy el mejor crítico.$0"
+                },
+                "DuringMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "¡JA! Vale, esa ha sido buenísima.$1"
+                },
+                "AfterMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Me he reído bastante. Creo que voy a recomendarla la próxima vez que alguien me pregunte qué película ver.$1"
+                }
+              },
+              "Id": "reaction_3"
+            },
+            {
+              "Tag": "horror",
+              "Response": "dislike",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Bueno, una película de miedo. No es que sea mi género favorito, pero tampoco voy a echarme atrás ahora.$0"
+                },
+                "DuringMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "¡¿PERO DE DÓNDE HA SALIDO ESO?!$7#$b#Vale, vale... Ya estoy preparado.$5"
+                },
+                "AfterMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Ha estado bien, pero creo que voy a tardar un poco en olvidarme de algunas escenas.$0"
+                }
+              },
+              "Id": "reaction_4"
+            },
+            {
+              "Tag": "love",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "A veces viene bien ver algo bonito.$1"
+                },
+                "DuringMovie": null,
+                "AfterMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Ha sido muy dulce. Me gustan las historias que consiguen que te preocupes por sus personajes.$4#$b#Aunque algunas partes eran un poco predecibles.$1"
+                }
+              },
+              "Id": "reaction_5"
+            },
+            {
+              "Tag": "like",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Creo que esta puede gustarme. He visto un par de comentarios positivos sobre ella.$1#$b#¡Vamos a verlo!$1"
+                },
+                "DuringMovie": null,
+                "AfterMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "¡Sí, me ha gustado! Tengo que contarselo a los demas lo buena que es.$1"
+                }
+              },
+              "Id": "reaction_6"
+            },
+            {
+              "Tag": "dislike",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "No conozco demasiado esta película, pero tengo curiosidad por verla.$0"
+                },
+                "DuringMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "(Edd intenta seguir la película, aunque cada vez parece más distraído.)$0"
+                },
+                "AfterMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "No creo que vuelva a verla por mi cuenta.$0#$b#Pero tampoco me arrepiento de haber venido contigo. ¡La próxima elegimos otra!$1"
+                }
+              },
+              "Id": "reaction_7"
+            },
+            {
+              "Tag": "seen_love",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "¡Anda, esta ya la he visto! Me gustó bastante la primera vez.$1#$b#No me importa repetirla. Seguro que hay detalles que se me escaparon.$0"
+                },
+                "DuringMovie": null,
+                "AfterMovie": null
+              },
+              "Id": "reaction_8"
+            },
+            {
+              "Tag": "seen_like",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Creo que ya vi esta hace un tiempo. Recuerdo que me entretuvo bastante.$1#$b#A ver si sigo opinando lo mismo después de verla otra vez.$0"
+                },
+                "DuringMovie": null,
+                "AfterMovie": null
+              },
+              "Id": "reaction_9"
+            },
+            {
+              "Tag": "seen_dislike",
+              "Response": "like",
+              "Whitelist": [],
+              "SpecialResponses": {
+                "BeforeMovie": {
+                  "ResponsePoint": null,
+                  "Script": null,
+                  "Text": "Me suena esta película... Sí, ya la había visto.$0#$b#Bueno, quizá esta vez consiga encontrarle algo que me guste. Nunca se sabe.$1"
+                },
+                "DuringMovie": null,
+                "AfterMovie": null
+              },
+              "Id": "reaction_10"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

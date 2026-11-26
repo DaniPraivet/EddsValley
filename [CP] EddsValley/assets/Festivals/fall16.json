@@ -36,8 +36,8 @@
             "Action": "EditData",
             "Target": "Data/Festivals/fall16",
             "Entries": {
-                "Tom": "Madre mía, cuánta gente hay…$2#Pero al menos hay menos niños gritones por aqui.$1",
-                "Tom_spouse": "No soy muy fan de las multitudes, @.$1#$b#Demasiado ruido, demasiada gente.$1#$b#Pero venir contigo lo hace bastante más soportable.$1#$b#Supongo que así hasta me gusta un poco.$1"
+                "Tom": "Hay demasiadas actividades para un solo día. He probado un par de juegos y ya me arrepiento de haber venido.$0#$b#Aunque la feria tiene su encanto.$1",
+                "Tom_spouse": "No soy muy fan de las multitudes, @.$1#$b#Hay demasiado ruido, y demasiada gente.$1#$b#Pero venir contigo lo hace bastante más soportable.$1#$b#Supongo que así hasta me gusta un poco.$1"
             }
         },
         {
@@ -76,8 +76,8 @@
             "Action": "EditData",
             "Target": "Data/Festivals/fall16",
             "Entries": {
-                "Tord": "Madre mía, cuánta gente hay…$2#Pero al menos hay menos niños gritones por aqui.$1",
-                "Tord_spouse": "No soy muy fan de las multitudes, @.$1#$b#Demasiado ruido, demasiada gente.$1#$b#Pero venir contigo lo hace bastante más soportable.$1#$b#Supongo que así hasta me gusta un poco.$1"
+                "Tord": "Una feria con competiciones, premios y juegos. Por fin un evento que merece la pena.$1#$b#Voy a intentar ganar en todo lo que pueda.$2",
+                "Tord_spouse": "Quiero que veas cómo se hace. Llevo un rato practicando y no pienso perder contra cualquiera que se acerque a esta feria.$1#$b#Bueno, contigo podría hacer una excepción. Quizá.$4"
             }
         }
     ]

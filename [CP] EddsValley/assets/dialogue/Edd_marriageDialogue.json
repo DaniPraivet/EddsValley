@@ -1,0 +1,130 @@
+{
+  "patio_Edd": "Me gusta sentarme aquí a estas horas.$0#$b#Desde este lado de la casa se ve casi todo el terreno. A veces me quedo mirando las nubes e intento encontrarles formas.$1#$b#La de ahí parece una oveja. Una oveja bastante enfadada, si me preguntas.$0",
+  "spouseRoom_Edd": "¡He tenido una idea para esta habitación!$1#$b#Podríamos cambiar un poco los muebles de sitio y aprovechar mejor el espacio. Incluso he pensado en hacer una pequeña estantería.$0#$b#No te preocupes, esta vez he medido antes de empezar. Creo.$5",
+  "Rainy_Day_0": "¡Vaya, menudo chaparrón!$7#$b#Me he quedado un rato viendo cómo caía el agua desde la ventana. Es curioso lo rápido que cambia el paisaje cuando llueve así.$0#$b#Creo que hoy voy a tomármelo con calma. Si necesitas algo, estaré por aquí. Probablemente en el sofá.$1",
+  "Rainy_Day_1": "He salido un momento a comprobar el estado de los cultivos.$0#$b#La tierra estaba tan embarrada que casi pierdo una bota. He tenido que tirar de ella con las dos manos.$5#$b#La próxima vez esperaré a que escampe. O me compraré unas botas mejores.$1",
+  "Rainy_Day_2": "¿Sabes qué me apetece hacer hoy? Quedarme en casa, poner la televisión y no preocuparme por nada.$0",
+  "Rainy_Day_3": "El sonido de la lluvia en el tejado es bastante agradable.$0#$b#Cuando vivíamos en la ciudad, casi siempre quedaba tapado por los coches y el ruido de la calle.$1#$b#Me alegro de que ahora podamos escuchar cosas así. Aunque preferiría que el agua no entrase por la ventana de atras.$5",
+  "Rainy_Day_4": "¡He encontrado una gotera!$7#$b#Bueno, en realidad la he encontrado porque me ha caído una gota justo en la cabeza mientras pasaba por debajo.$1",
+  "Rainy_Day_Edd": "Hoy he estado pensando en lo mucho que ha cambiado nuestra vida desde que llegamos aquí.$0#$b#Al principio me costaba acostumbrarme a tener tanto espacio alrededor. Ahora me resulta raro pasar un día entero sin salir a dar una vuelta por el terreno.$1#$b#Supongo que hemos acabado encontrando nuestro sitio. Y me gusta que sea contigo.$4",
+  "Indoor_Day_0": "¡Buenos días! ¿Has dormido bien?$1#$b#Yo bastante. Aunque he tenido un sueño rarísimo en el que intentaba llegar a casa y todas las puertas daban al mismo pasillo.$0#$b#Me he despertado justo cuando estaba a punto de encontrar la salida. Todavía quiero saber cómo acababa.$5",
+  "Indoor_Day_1": "He estado buscando algo que hacer esta mañana.$0#$b#He empezado a ordenar un cajón, he encontrado unas fotografías antiguas y he terminado sentado en el suelo mirándolas durante media hora.$1#$b#No ha sido una mañana especialmente productiva, pero me lo he pasado bien.$0",
+  "Indoor_Day_2": "¿Sabes? Nunca pensé demasiado en cómo sería estar casado.$0#$b#Y ahora resulta que tengo a alguien con quien hablar de cualquier tontería, compartir la casa y discutir sobre quién ha dejado la ventana abierta.$1#$b#No está nada mal. De hecho, me gusta bastante.$4",
+  "Indoor_Day_3": "He estado mirando el calendario y me he dado cuenta de que llevamos bastante tiempo sin hacer una excursión.$0#$b#Podríamos preparar algo y pasar el día fuera, sin preocuparnos por las tareas de la granja.$1#$b#Aunque seguramente acabemos hablando de la granja igualmente. Nos conocemos.$0",
+  "Indoor_Day_4": "¡Eh, ven un momento!$1#$b#Estaba pensando que podríamos cambiar las cortinas del dormitorio. Entra mucha luz por la mañana y a veces me despierto antes de lo que me gustaría.$0#$b#Claro que, si prefieres seguir despertándome tú, tampoco voy a protestar.$4",
+  "Indoor_Day_Edd": "Hoy he recibido una llamada de Tom.$0#$b#Quería saber si seguía teniendo aquella caja de cables que dejamos en el almacén. Le he dicho que sí, aunque no tengo ni idea de dónde está.$5#$b#Quizá debería haberle preguntado para qué la necesita antes de prometerle que la encontraría. Bueno, todavía tenemos tiempo.$1",
+  "Indoor_Day_5": "He intentado hacer un poco de ejercicio esta mañana.$1#$b#He salido a correr por el camino, he dado una vuelta por el terreno y he vuelto a casa bastante satisfecho conmigo mismo.$0",
+  "Rainy_Night_0": "Me encanta cómo suena la lluvia cuando estamos dentro de casa.$0#$b#Podría quedarme aquí escuchándola durante horas. Es una de esas cosas que nunca me canso de oír.$1#$b#Ven, ponte conmigo. Creo que esta noche no tenemos ninguna obligación de movernos de aquí.$4",
+  "Rainy_Night_1": "He dejado mi chaqueta secándose junto a la entrada.$0#$b#He salido a revisar el huerto y he acabado con las mangas empapadas. Al menos he conseguido cerrar bien la ventana.$1#$b#Ahora solo quiero ponerme algo cómodo y pasar un rato contigo. ¿Te apetece?$4",
+  "Rainy_Night_2": "Hoy he pasado un buen rato intentando recordar dónde guardamos las herramientas para arreglar el tejado.$0",
+  "Rainy_Night_3": "He puesto una película esta tarde, pero me he quedado dormido antes de que terminase.$0#$b#Lo peor es que ahora no recuerdo ni el título ni por dónde iba la historia.$5",
+  "Rainy_Night_4": "Estaba pensando en lo bien que nos ha quedado la casa.$0#$b#Todavía hay cosas que podríamos mejorar, claro, pero cada vez se parece más a un sitio en el que hemos vivido toda la vida.$1#$b#Me gusta volver aquí después de pasar el día fuera. Sobre todo cuando sé que vas a estar esperándome.$4",
+  "Rainy_Night_5": "¡He oído un ruido fuera!$7#$b#No sé qué ha sido, pero ha sonado como si alguien hubiese tirado algo al suelo.$5#$b#Podría ir a mirar... aunque también podría esperar a mañana. Si es un monstruo, seguramente no le importe que duerma primero.$0",
+  "Rainy_Night_Edd": "He estado mirando por la ventana y el camino está completamente cubierto de barro.$0#$b#Mañana tendremos que ir con cuidado al salir. No quiero que ninguno de los dos acabe resbalando y aterrizando de espaldas.$1#$b#Aunque, si te pasa, intentaré ayudarte antes de reírme, lo prometo.$4",
+  "Indoor_Night_0": "¡Ya estoy en casa!$1#$b#He pasado la tarde dando una vuelta por el pueblo. Me he encontrado con un par de personas y he terminado hablando más tiempo del que esperaba.$0#$b#Es fácil perder la noción del tiempo por aquí. ¿Qué tal te ha ido el día?$1",
+  "Indoor_Night_1": "He estado pensando en volver a visitar la ciudad algún día.$0#$b#No es que eche de menos el ruido ni las prisas, pero hay algunas tiendas que me gustaría volver a ver. Y todavía tengo curiosidad por saber qué habrá sido de ciertos sitios.$1#$b#Podríamos organizar una visita cuando tengamos unos días libres.$0",
+  "Indoor_Night_2": "He cambiado las sábanas y he ventilado un poco el dormitorio.$1#$b#También he encontrado una manta que llevaba meses guardada en el armario. No recuerdo de dónde salió, pero es bastante suave.$0#$b#La he dejado a los pies de la cama. Podemos usarla esta noche si refresca.$4",
+  "Indoor_Night_3": "Hoy he intentado arreglar el reloj de la cocina.$0#$b#Llevaba varios días adelantándose y me estaba volviendo loco. Creo que he conseguido dejarlo bien, aunque ahora hace un ruido distinto.$1",
+  "Indoor_Night_4": "¿Te apetece que mañana vayamos a ver a Robin?$0#$b#Se me ha ocurrido que podríamos ampliar un poco el porche. Hay sitio de sobra y estaría bien tener un rincón donde sentarnos cuando haga buen tiempo.$1#$b#Además, podríamos poner unas sillas cómodas.$0",
+  "Indoor_Night_Edd": "¿Has terminado todo lo que tenías que hacer?$1#$b#Bien, porque llevo un rato esperando para contarte algo. He encontrado una vieja caja con algunas cosas de cuando llegamos a la granja.$0#$b#Hay recuerdos bastante curiosos ahí dentro. Mañana podemos mirarlos juntos, si te apetece.$4#$b#Pero ahora ven aquí. Creo que ya hemos tenido suficiente actividad por hoy.$1",
+  "funLeave_Edd": "Voy a pasar un rato por el Saloon.$1#$b#Hace días que no veo a Gus y me apetece salir un poco de casa. Quizá también me encuentre con alguno de los demás.$0#$b#No creo que tarde demasiado. Te guardaré un abrazo para cuando vuelva.$4",
+  "funReturn_Edd": "¡Ya estoy en casa!$1#$b#He estado un rato en el Saloon y he acabado hablando con Gus sobre las cosas que pasan por el pueblo. Siempre parece enterarse de todo antes que nadie.$0#$b#También he visto a Willy. Me ha contado que últimamente hay bastante movimiento en el río.$1#$b#Quizá mañana podamos acercarnos a echar un vistazo. Me gustaría pasar un rato contigo fuera de la granja.$4^¡Ya estoy en casa!$1#$b#He coincidido con Matt y hemos terminado hablando de una película que vimos hace años. Ha intentado convencerme de que la recordaba mal, pero estoy bastante seguro de que tengo razón.$0#$b#No hemos llegado a ninguna conclusión, como era de esperar. ¿Qué tal tu tarde? Me alegro de estar de vuelta.$4",
+  "Outdoor_0": "He estado revisando los árboles del terreno.$0#$b#Algunos necesitan un poco de atención y hay un par de ramas que deberíamos quitar antes de que se conviertan en un problema.$1#$b#Me gusta tener algo que hacer por aquí. Aunque a veces me distraigo y termino dando una vuelta sin haber terminado lo que había empezado.$0",
+  "Outdoor_1": "Hoy he estado hablando con Robin sobre algunas mejoras que podríamos hacer en la granja.$1#$b#Tiene un montón de ideas y parece que siempre sabe cómo construir cualquier cosa que se te ocurra.$0#$b#Me ha entrado el gusanillo de aprender un poco más de carpintería. Quizá podría hacer alguna cosa por mi cuenta.$1",
+  "Outdoor_2": "He encontrado un rincón bastante agradable cerca de los árboles, donde da la sombra casi toda la tarde.$0#$b#Creo que podríamos poner una pequeña mesa y unas sillas. Sería un buen sitio para descansar cuando terminemos con las tareas.$1#$b#Y si un día no nos apetece hacer nada, siempre podemos sentarnos allí a no hacer absolutamente nada. Se me da bastante bien.$4",
+  "Outdoor_3": "Esta mañana he estado siguiendo unas huellas cerca del límite de la granja.$5#$b#No he conseguido averiguar de qué animal eran, pero se adentraban bastante en el bosque.$0#$b#Me ha dado curiosidad y he seguido el rastro durante un rato. No he encontrado nada interesante, aunque ahora tengo una excusa para volver a explorar por allí.$1",
+  "Outdoor_4": "He estado charlando con Marnie sobre los animales del rancho.$0#$b#Me ha contado algunas cosas sobre sus cuidados que no sabía.$0",
+  "Outdoor_Edd": "Me he pasado un rato pensando en cómo aprovechar mejor esta parte del terreno.$0#$b#Podríamos dejar un camino entre los árboles y poner algunas luces para cuando volvamos a casa al anochecer.$1#$b#No hace falta que lo hagamos todo ahora. Me gusta ir mejorando este sitio poco a poco contigo.$4",
+  "OneKid_0": "%kid1 ha decidido que hoy es un buen día para esconderse debajo de la mesa.$0#$b#Le he preguntado qué estaba haciendo y me ha dicho que era un secreto.$1#$b#No he querido estropear la operación. Aunque me ha costado bastante no reírme cuando ha intentado salir por el lado equivocado.$0",
+  "OneKid_1": "He pasado un rato con %kid1 esta mañana.$1#$b#Hemos salido a dar una vuelta por la granja y me ha hecho un montón de preguntas sobre los animales y las plantas.$0#$b#Algunas no he sabido responderlas, así que tendremos que investigar juntos. Me gusta que tenga tanta curiosidad.$1#$b#Podríamos llevarle al bosque uno de estos días. Seguro que encuentra algo que le llame la atención.$0",
+  "TwoKids_0": "Hoy he encontrado a %kid1 y %kid2 jugando con unas cajas en el salón.$0#$b#Habían construido una especie de fortaleza y, por lo visto, yo era el monstruo que tenía que intentar entrar.$1#$b#He perdido la batalla de forma bastante humillante. Creo que tendré que entrenar antes del próximo enfrentamiento.$0",
+ "TwoKids_1": "Esta mañana me he despertado porque alguien me estaba tocando la nariz.$7#$b#He abierto los ojos y tenía a %kid1 y %kid2 mirándome fijamente, esperando a que despertara. No sé cuánto tiempo llevaban ahí.$0#$b#Después han empezado a hacerme preguntas. Todas a la vez. Creo que ni siquiera habían terminado de formular la primera cuando ya estaban con la tercera.$1#$b#No cambiaría esas mañanas por nada.$4",
+
+"TwoKids_2": "He intentado enseñarles a %kid1 y %kid2 a recoger sus cosas después de jugar.$0#$b#La primera vez ha funcionado bastante bien. La segunda han empezado a discutir sobre quién había sacado cada juguete.$2#$b#Al final hemos acabado recogiendo los tres. Bueno, cuatro, si contamos al peluche que han dejado en mitad del pasillo.$1",
+
+"Good_0": "Hoy me he levantado con ganas de hacer algo diferente.$1#$b#He estado revisando algunas de las cosas que tenemos guardadas y he encontrado un montón de objetos que ni recordaba que teníamos.$0#$b#Creo que deberíamos dedicar una tarde a decidir qué queremos conservar y qué podemos tirar. Aunque seguramente acabaré encontrando una excusa para quedármelo todo.$5",
+
+"Good_1": "He pasado por el Saloon esta tarde y Gus me ha estado contando cómo empezó a trabajar allí.$0#$b#Parece que lleva más tiempo del que pensaba. Tiene un montón de historias sobre gente que ha pasado por el local.$1#$b#Me gusta escuchar esas cosas. A veces uno conoce a alguien durante años y todavía le quedan historias por contar.$0",
+
+"Good_2": "Hoy he visto a Leah trabajando cerca de su cabaña.$0#$b#Me ha enseñado una pieza en la que lleva varios días trabajando. No sé cómo consigue tener tanta paciencia para dedicarle horas a algo tan pequeño.$1#$b#Yo probablemente habría terminado haciendo otra cosa a mitad del proceso. Aunque me ha entrado curiosidad por ver cómo queda cuando la termine.$0",
+
+"Good_3": "He estado pensando que últimamente te encargas de demasiadas cosas.$0#$b#Sé que la granja necesita atención, pero no tienes que hacerlo todo tú. Puedo ocuparme de una parte de las tareas mientras tú descansas.$5",
+
+"Good_4": "Hoy me he encontrado con Evelyn mientras paseaba por el pueblo.$1#$b#Me ha preguntado por nuestra vida juntos y parecía bastante contenta al saber que nos iba bien.$0#$b#Tiene una forma muy agradable de hablar con la gente. Siempre consigue que una conversación sencilla te alegre un poco el día.",
+
+"Good_5": "A veces pienso en cómo empezó todo entre nosotros.$0#$b#No hubo ningún momento especialmente espectacular. Empezamos a pasar más tiempo juntos, a conocernos mejor y, cuando me quise dar cuenta, ya estaba pensando en ti incluso cuando no estabas delante.$1#$b#Supongo que algunas de las mejores cosas pasan sin que uno las planee.$4",
+
+"Good_6": "He encontrado unos discos que hacía muchísimo tiempo que no escuchaba.$1#$b#Me he puesto uno mientras ordenaba y he terminado sentado en el suelo, escuchándolo entero. Había olvidado lo mucho que me gustaba.$0#$b#Esta noche podríamos escuchar música juntos. Tú eliges el disco y yo me encargo de no hablar durante las canciones. Bueno, lo intentaré.$1",
+
+"Good_8": "Tengo algo para ti.$1#$b#Lo he visto mientras estaba en el pueblo y me ha parecido que te gustaría. No tenía pensado comprar nada, pero después de verlo ya no he podido dejarlo allí.$0#$b#Espero haber acertado. Me hace ilusión darte cosas de vez en cuando, aunque sean pequeñas.$4",
+
+"Good_9": "He estado mirando las cosas que tenemos pendientes para esta semana.$0#$b#Antes no habría imaginado que acabaría organizando mis días teniendo en cuenta los planes de otra persona. Y, sin embargo, aquí estoy, intentando encontrar un hueco para que podamos pasar una tarde juntos.$4",
+
+"Neutral_0": "He intentado arreglar el grifo de la cocina esta mañana.$0#$b#Al principio parecía bastante sencillo, pero he terminado con una llave inglesa en una mano y sin saber qué hacer con la otra.$5#$b#He conseguido que deje de gotear. Eso sí, ahora hace un ruido bastante extraño cuando lo abres.$1",
+
+"Neutral_1": "He pasado un rato por el Saloon esta tarde.$0#$b#Gus me ha preguntado si ya me había acostumbrado a estar casado. Le he dicho que sí, pero creo que esperaba una respuesta mucho más interesante.$5#$b#¿Qué quieres que le diga? Me gusta vivir contigo.$1",
+
+"Neutral_2": "He salido a dar una vuelta con %kid1 esta mañana.$1#$b#Se ha detenido cada pocos pasos para mirar algo distinto. Una piedra, una hoja, un insecto... Todo parecía interesarle muchísimo.$0#$b#Me ha recordado que a veces vamos demasiado deprisa y nos perdemos cosas que tenemos justo delante.$1",
+
+"Neutral_3": "Willy me ha hablado de una zona del río que todavía no conozco.$0#$b#Dice que allí se pueden encontrar peces bastante interesantes, pero no me ha querido contar exactamente dónde está.$5#$b#Creo que disfruta demasiado guardándose sus pequeños secretos. Tendré que encontrar el sitio por mi cuenta.$1",
+
+"Neutral_4": "He echado un vistazo al tablón de anuncios del pueblo.$0#$b#Hay una petición para conseguir materiales de construcción y otra para encontrar algo que, sinceramente, no sabría ni dónde empezar a buscar.$5#$b#Me gusta que la gente pueda pedir ayuda así. Hace que el pueblo parezca un poco más unido.$1",
+
+"Neutral_5": "Me he encontrado con Tord esta mañana y hemos hablado un rato.$0#$b#Últimamente parece tener la cabeza llena de proyectos. Me ha contado una idea nueva, aunque todavía no estoy seguro de haber entendido cómo piensa llevarla a cabo.$5#$b#Le he dicho que tenga cuidado. No quiero tener que ayudarle a salir de otro lío.$1",
+
+"Neutral_6": "He puesto la radio mientras hacía unas cosas por casa.$0#$b#Han hablado de los cambios que ha habido en el valle durante los últimos años. Es curioso pensar en cómo era todo cuando llegamos.$1#$b#Todavía recuerdo lo extraño que me parecía vivir tan lejos de la ciudad. Ahora me cuesta imaginarme volviendo a aquel ritmo.$0",
+
+"Neutral_7": "Hoy he estado un rato con Evelyn y George.$1#$b#Me han contado algunas cosas de cuando eran más jóvenes. George tiene una forma bastante peculiar de recordar el pasado, pero Evelyn siempre consigue que termine riéndose.$0#$b#Me gustaría escuchar más historias suyas algún día.$2",
+
+"Bad_0": "He intentado ajustar una de las piezas, pero ahora la silla no para de cojear.$0#$b#Voy a dejarla tranquila por hoy, necesito un descanso.$2",
+
+"Bad_1": "He tenido una conversación bastante desagradable con Tord.$2#$b#No ha sido nada especialmente grave, pero hay veces que parece que estamos hablando de cosas completamente distintas.$0#$b#Supongo que hay asuntos que todavía nos cuesta dejar atrás. No quiero pasarme la noche dándole vueltas.$2#$b#¿Te importa si me quedo un rato contigo?$0",
+
+"Bad_2": "He pasado casi toda la tarde intentando pescar algo y no he conseguido ni una captura decente.$2#$b#En un momento dado he visto un pez enorme cerca de la orilla. He lanzado el sedal y, por supuesto, ha desaparecido antes de que pudiera hacer nada.$0#$b#Volveré mañana. No pienso dejar que el río se salga con la suya.$2",
+
+"Bad_3": "Matt ha venido a casa para devolverme algo que le había prestado.$0#$b#Ha terminado contándome una historia sobre una excursión a las minas que, según él, podría haber acabado fatal.$5#$b#No sé cómo consigue meterse en situaciones así y salir de ellas como si nada. Me alegro de que esté bien, pero debería tener un poco más de cuidado.$2",
+
+"Bad_4": "He intentado preparar algo para esta noche y he calculado mal el tiempo.$2#$b#Cuando me he dado cuenta, ya estaba todo demasiado hecho. No ha sido mi mejor momento en la cocina.$0#$b#No pasa nada, mañana lo intentaré de nuevo. Al menos he aprendido cuánto tarda en cocinarse.$1",
+
+"Bad_5": "Llevo toda la mañana buscando una de mis herramientas.$2#$b#He mirado en el patio, en el almacén y hasta debajo de los muebles. Estaba justo donde la había dejado, pero cubierta por un montón de cosas.$0#$b#Creo que ha llegado el momento de ordenar ese sitio de una vez. Aunque seguramente vuelva a desordenarlo en cuanto necesite algo.$2",
+
+"Bad_6": "He pasado por la tienda de Pierre y he acabado escuchando una conversación sobre los precios.$2#$b#No entiendo cómo puede hablar tanto de ayudar al pueblo y después cobrar lo que cobra por algunas cosas.$0#$b#En fin, no merece la pena enfadarse por eso todo el día. Ya encontraremos otra forma de conseguir lo que necesitamos.$1",
+
+"Bad_7": "Hoy me he levantado con muy poca energía.$2#$b#No he dormido demasiado bien y me está costando concentrarme hasta en las cosas más sencillas.$0#$b#Creo que voy a dejar lo que tenía pensado para mañana. ¿Podemos quedarnos juntos un rato? Me vendría bien tener un día tranquilo.$4",
+
+"Bad_8": "He ido al pueblo con la intención de hacer unas compras y he vuelto con la mitad de lo que necesitábamos.$2#$b#Me he entretenido hablando con varias personas y, cuando he mirado la hora, las tiendas estaban a punto de cerrar.$0#$b#Mañana volveré a intentarlo. Esta vez voy a llevar una lista y no pienso desviarme del camino.$1",
+
+"Bad_9": "Hoy no he conseguido ir a dar una vuelta.$2#$b#He intentado buscar tiempo, pero al final no me ha dado tiempo.$0#$b#Quizá necesito dejar de insistir por hoy.$1",
+
+"spring_1": "¡Feliz año nuevo!$1#$b#No sé qué nos traerá este año, pero tengo ganas de descubrirlo. Hay muchas cosas que todavía quiero hacer por aquí.$0#$b#Podríamos proponernos alguna aventura juntos. No hace falta que sea nada complicado. Con salir a explorar un sitio nuevo ya me doy por satisfecho.$4",
+
+"summer_10": "Mañana es el Luau. Me pregunto qué habrán preparado este año.$1#$b#El alcalde siempre parece tomarse muy en serio lo de organizarlo todo. Espero que no se ponga demasiado nervioso con la visita del gobernador.$0#$b#Podríamos ir juntos y buscar un buen sitio para ver cómo empieza. Me gusta pasar estos días contigo.$4",
+
+"summer_27": "Mañana podremos ver las medusas de la noche.$1#$b#Siempre me sorprende lo mucho que cambia el mar cuando aparecen. Es difícil creer que algo tan pequeño pueda iluminarlo todo de esa manera.$0#$b#Quiero encontrar un sitio tranquilo para verlo contigo. Podemos quedarnos hasta que termine el espectáculo, sin ninguna prisa.$4",
+
+"winter_1": "Ya estamos en invierno. He sacado la ropa de abrigo y he comprobado que algunas cosas necesitan un arreglo.$0#$b#También he encontrado una bufanda que llevaba años sin ponerme. No recuerdo cuándo la compré, pero sigue estando bastante bien.$1#$b#Deberíamos salir a dar una vuelta cuando nieve. Me gusta cómo queda el valle en esta época.$0",
+
+"winter_14": "Mañana empieza el Mercado Nocturno. Tengo ganas de ver qué puestos han venido este año.$1#$b#La última vez encontré algunas cosas bastante curiosas y me quedé con ganas de mirar más tranquilamente.$0#$b#Podemos recorrerlo juntos. Y si ves algo que te guste, no dudes en decírmelo.$4",
+
+"winter_28": "Mañana termina el año.$0#$b#Me he quedado pensando en todo lo que hemos vivido desde que llegamos a la granja. Han cambiado muchas cosas, y todavía nos quedan un montón de experiencias por delante.$1#$b#Estoy contento de haber construido esta vida contigo. No se me ocurre una forma mejor de terminar el año.$4",
+
+"spring_Edd": "La primavera siempre me da ganas de salir a explorar.$1#$b#Hay partes del bosque que todavía no conozco demasiado bien y me gustaría recorrerlas antes de que empiece a hacer demasiado calor.$0#$b#Podríamos llevar algo para pasar la tarde fuera. No hace falta que tengamos un destino concreto; podemos decidirlo por el camino.$1",
+
+"summer_Edd": "Hoy he salido un rato y he vuelto con la sensación de que el sol me estaba siguiendo.$2#$b#Me gusta el verano, pero hay días en los que el calor parece no dejarte pensar con claridad.$0#$b#Creo que voy a pasar la tarde dentro de casa. Si quieres compañía, estaré encantado de compartir el sofá contigo.$4",
+
+"fall_Edd": "He estado paseando por el bosque y he visto que las hojas ya están empezando a cambiar de color.$1#$b#Me gusta esta época del año. El valle parece distinto cada vez que sales de casa, y siempre hay algún rincón que merece la pena volver a visitar.$0#$b#Deberíamos salir juntos antes de que llegue el frío de verdad.$4",
+
+"winter_Edd": "Hace bastante frío fuera. He comprobado las ventanas y me he asegurado de que no entre aire por ninguna rendija.$0#$b#No quiero pasarme el invierno intentando calentar una casa que parece tener agujeros por todas partes.$1#$b#Esta noche podríamos quedarnos cerca de la chimenea. Me parece un plan estupendo.$4",
+
+"Resort": "¡Por fin hemos llegado!$1#$b#Tenía ganas de ver la isla. Hay un montón de sitios que me gustaría explorar y seguro que encontramos algo interesante por el camino.$0#$b#Eso sí, no pienso pasarme todo el día corriendo de un lado a otro. También hemos venido a descansar.$1",
+
+"Resort_Bar": "He estado mirando lo que ofrecen aquí.$1#$b#Tienen algunas bebidas que no había visto nunca. Me gustaría probar algo distinto por una vez.$0#$b#Podemos sentarnos un rato y disfrutar de las vistas. No todos los días tenemos la oportunidad de pasar una tarde así juntos.$4",
+
+"Resort_Entering": "¡Vamos, vamos! Quiero ver qué hay por aquí.$1#$b#He visto un camino que parece llevar hacia una zona bastante apartada de la isla y me gustaría echar un vistazo.$0#$b#No te preocupes, no pienso alejarme demasiado. Bueno... intentaré no hacerlo.$5",
+
+"Resort_Leaving": "Me lo he pasado muy bien estos días.$1#$b#Me ha gustado conocer la isla y tener tiempo para hacer cosas sin estar pendiente de las tareas de la granja.$0#$b#Aunque estoy deseando volver a casa. Echo de menos nuestras cosas, nuestra cama y la tranquilidad de estar contigo.$4",
+
+"Resort_Shore": "He estado caminando por la orilla y he encontrado un montón de conchas distintas.$1#$b#Algunas tienen formas bastante curiosas. He guardado una para ti, aunque todavía no sé dónde podríamos ponerla.$0#$b#Podríamos sentarnos aquí un rato antes de volver. No tenemos ninguna prisa.$4",
+
+"Resort_Wander": "He encontrado un sendero que lleva hasta una parte de la isla que no habíamos visto.$1#$b#Hay bastante vegetación y apenas se escucha nada aparte de los pájaros. Me he quedado un rato explorando por allí.$0#$b#Me gustaría volver contigo. Creo que te gustaría ese sitio.$4"
+}

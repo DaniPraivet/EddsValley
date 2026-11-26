@@ -37,8 +37,8 @@
             "Action": "EditData",
             "Target": "Data/Festivals/winter25",
             "Entries": {
-                "Tom": "Hay demasiada comida para un solo salón.$0#$b#Y demasiada gente fingiendo que no quiere repetir.$1",
-                "Tom_spouse": "Nunca fui muy fan de estas celebraciones.$7#$b#Pero ahora tienen sentido.$1#$b#Casa, calor, comida…$1#$b#Y tú.$1"
+                "Tom": "La Fiesta de la Estrella Invernal es una buena excusa para reunirse, supongo.$1#$b#No celebro estas fiestas, pero no quita que la comida se vea de maravilla.$0",
+                "Tom_spouse": "Me alegra pasar el invierno contigo. Estar en casa juntos ya es suficiente para mí.$4"
             }
         }
     ]

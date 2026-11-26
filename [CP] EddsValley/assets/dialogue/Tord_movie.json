@@ -55,7 +55,7 @@
             },
             {
               "Tag": "family",
-              "Response": "like",
+              "Response": "dislike",
               "Whitelist": [],
               "SpecialResponses": {
                 "BeforeMovie": {
@@ -101,7 +101,7 @@
             },
             {
               "Tag": "horror",
-              "Response": "dislike",
+              "Response": "like",
               "Whitelist": [],
               "SpecialResponses": {
                 "BeforeMovie": {
@@ -124,7 +124,7 @@
             },
             {
               "Tag": "love",
-              "Response": "like",
+              "Response": "dislike",
               "Whitelist": [],
               "SpecialResponses": {
                 "BeforeMovie": {

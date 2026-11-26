@@ -35,7 +35,7 @@
             "Target": "Data/Festivals/summer20",
             "Entries": {
                 "Tom": "Pescar es mejor de lo que la gente cree, al menos no hay menos gente molesta por aquí.$1#Aunque no entiendo muy bien qué sentido tiene esto...$2",
-                "Tom_spouse": "Fishing isn't really my thing, @.$1#But I'm glad we could share this time together.$1"
+                "Tom_spouse": "¿Vas a participar? Puedo acompañarte un rato. Aunque no esperes que me pase todo el día mirando un flotador.$1"
             }
         },
         {
@@ -43,7 +43,7 @@
             "Action": "EditData",
             "Target": "Data/Festivals/summer21",
             "Entries": {
-                "Tom": "Pescar es aburrido, pero al menos hay menos gente molesta por aqui.$1#Aunque no entiendo muy bien qué sentido tiene esto...$2",
+                "Tom": "Otro día de pesca. Espero que los participantes hayan dormido bien, porque algunos llevan aquí desde primera hora.$0#$b#Yo sigo sin entender de dónde sacan tanta paciencia.$1",
                 "Tom_spouse": "Un día de estos, seré capaz de pescar una ballena…$0#Otra vez...$1"
             }
         },
@@ -74,7 +74,7 @@
             "Action": "EditData",
             "Target": "Data/Festivals/winter15",
             "Entries": {
-                "Tom": "Este lugar parece una trampa para carteras.$2#$b#Luces bonitas, música rara y gente comprando cosas que no necesita.$1#$b#Admito que… tiene su encanto.$1",
+                "Tom": "Este lugar parece una trampa para carteras.$2#$b#Admito que… tiene su encanto.$1",
                 "Tom_spouse": "Normalmente huiría de un sitio así.$1#$b#Pero caminar contigo entre las luces, sin prisa…$1#$b#Hace que no me moleste quedarme un rato más.$1"
             }
         },
@@ -83,7 +83,7 @@
             "Action": "EditData",
             "Target": "Data/Festivals/winter16",
             "Entries": {
-                "Tom": "Hoy está menos caótico que ayer.$1#$b#O tal vez ya me rendí.$1#$b#Matt seguramente ya se ha gastado todo.$2",
+                "Tom": "Matt seguramente ya se ha gastado todo.$2",
                 "Tom_spouse": "Me gusta este día más.$1#$b#Ya sé por dónde no pasar y contigo al lado todo se siente más… manejable.$1"
             }
         },
