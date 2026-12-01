@@ -1,3 +1,12 @@
 {
-  "Tord_Rain": "Cuando termina de llover la tierra se queda humeda.$0#$b#Me encanta ese olor.$1"
+  "Changes": [
+    {
+      "LogName": "Tord - Rainy Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/rainy",
+      "Entries": {
+        "Tord_Rain": "Cuando termina de llover la tierra se queda humeda.$0#$b#Me encanta ese olor.$1"
+      }
+    }
+  ]
 }

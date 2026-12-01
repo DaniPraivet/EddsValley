@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="36" height="31" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="594">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="36" height="31" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="595">
  <properties>
   <property name="DayTiles" value="Front 29 5 1253 Front 29 6 1285 Back 18 17 294 Back 21 17 262 Back 21 18 262 Back 8 12 226 Back 8 13 258 Back 5 13 258"/>
-  <property name="Doors" value="27 12 1 120 16 12 1 120 22 20 1 120"/>
+  <property name="Doors" value="27 12 1 120 16 12 1 120 22 20 1 120 31 12 1 120"/>
   <property name="NightTiles" value="Front 8 9 1253 Front 8 10 1285 Front 5 9 1253 Front 5 10 1285 Front 15 1 1253 Front 15 2 1285 Front 30 1 1253 Front 30 2 1285 Front 32 1 1253 Front 32 2 1285 Back 18 17 294 Back 21 17 262 Back 21 18 262 Back 8 12 226 Back 8 13 262 Back 5 13 262"/>
   <property name="ViewportFollowPlayer" type="bool" value="true"/>
   <property name="Warp" value="15 28 EddsWorld_Eddsworld_Village 20 11 16 28 EddsWorld_Eddsworld_Village 20 11 31 14 EddsWorld_Eddsworld_MattRoom 12 15"/>
@@ -274,6 +274,11 @@
   <object id="593" name="TileData" x="288.182" y="192" width="16" height="32">
    <properties>
     <property name="Action" value="Dialogue Nota de Tord. &quot;No toques los cojones si no es necesario.&quot;"/>
+   </properties>
+  </object>
+  <object id="594" name="TileData" x="496" y="192" width="16" height="16">
+   <properties>
+    <property name="Action" value="Door Matt"/>
    </properties>
   </object>
  </objectgroup>

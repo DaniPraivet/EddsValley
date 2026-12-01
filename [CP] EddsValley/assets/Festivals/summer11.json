@@ -1,5 +1,4 @@
 {
-<<<<<<< HEAD
     "Changes": [
         {
             "LogName": "Tom Luau Festival",
@@ -39,61 +38,8 @@
             "Entries": {
                 "Tom": "El gobernador viene todos los años y seguimos teniendo que fingir que su opinión sobre una sopa es importante.$0#$b#Al menos el evento es entretenido.$1",   
                 "Tom_spouse": "¿Has probado la sopa? Si está buena, perfecto. Si está horrible, siempre podemos irnos a casa y pedir otra cosa.$1"
-=======
-   "Changes":[
-      {
-         "LogName":"Tom Luau Festival",
-         "Action":"EditData",
-         "Target":"Data/Festivals/summer11",
-         "TextOperations":[
-            {
-               "Operation":"Append",
-               "Target":[
-                  "Entries",
-                  "Set-Up_additionalCharacters"
-               ],
-               "Value":"Tom 19 24 2",
-               "Delimiter":"/"
-            },
-            {
-               "Operation":"Append",
-               "Target":[
-                  "Entries",
-                  "MainEvent_additionalCharacters"
-               ],
-               "Value":"Tom 44 15 3",
-               "Delimiter":"/"
-            },
-            {
-               "Operation":"Append",
-               "Target":[
-                  "Entries",
-                  "Set-Up_additionalCharacters_y2"
-               ],
-               "Value":"Tom 73 9 0",
-               "Delimiter":"/"
-            },
-            {
-               "Operation":"Append",
-               "Target":[
-                  "Entries",
-                  "MainEvent_additionalCharacters_y2"
-               ],
-               "Value":"Tom 19 6 0",
-               "Delimiter":"/"
->>>>>>> 09287eacc85d67eb62ccca201c5664994b7ddefb
             }
-         ]
-      },
-      {
-         "LogName":"Tom Luau Festival Dialogue",
-         "Action":"EditData",
-         "Target":"Data/Festivals/summer11",
-         "Entries":{
-            "Tom":"Qué pocas ganas de hablar con la gente.$0# Bueno, al menos Abigail me entiende.$1",
-            "Tom_spouse":"Un año de estos alguien pondrá algo asqueroso en la sopa y nos tendremos que hacer los sorprendidos de que sepa horrible.$1"
-         }
-      },
+        },
       {
          "LogName":"Tord Luau Festival",
          "Action":"EditData",
@@ -145,6 +91,68 @@
             "Tord":"Odio el verano.$2#$b#Y esta sopa comunitaria no ayuda a mejorar mi opinión sobre la temporada.$1",
             "Tord_spouse":"Si sobrevivo a este calor sin quejarme más de la cuenta, considéralo un milagro.$3#$b#Quédate cerca, al menos así el día es soportable.$4"
          }
+      },
+      {
+         "LogName":"Edd Luau Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer11",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Edd 27 24 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters"],
+               "Value":"Edd 52 15 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Edd 81 9 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters_y2"],
+               "Value":"Edd 27 6 1",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Matt Luau Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer11",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Matt 15 24 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters"],
+               "Value":"Matt 40 15 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Matt 69 9 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters_y2"],
+               "Value":"Matt 15 6 3",
+               "Delimiter":"/"
+            }
+         ]
       }
    ]
 }

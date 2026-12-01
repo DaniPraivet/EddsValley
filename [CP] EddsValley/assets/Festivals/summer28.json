@@ -103,6 +103,68 @@
             "Tord":"Al menos de noche el calor da un respiro.$1#$b#Las medusas brillando no está mal, lo admito.$0",
             "Tord_spouse":"Vale, quizás el verano tiene un par de cosas rescatables.$1#$b#Esta vista siendo una de ellas... contigo al lado, claro.$4"
          }
+      },
+      {
+         "LogName":"Edd Dance of the Moonlight Jellies",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer28",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Edd 80 35 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters"],
+               "Value":"Edd 21 35 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Edd 46 24 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters_y2"],
+               "Value":"Edd 19 31 1",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Matt Dance of the Moonlight Jellies",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer28",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Matt 92 35 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters"],
+               "Value":"Matt 9 35 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Matt 34 24 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters_y2"],
+               "Value":"Matt 7 31 3",
+               "Delimiter":"/"
+            }
+         ]
       }
    ]
 }

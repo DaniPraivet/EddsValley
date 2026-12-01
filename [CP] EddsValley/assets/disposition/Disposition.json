@@ -66,7 +66,7 @@
                "IntroductionsQuest":"True",
                "SpouseRoom": {
                   "MapSourceRect": {
-                     "X": 18,
+                     "X": 24,
                      "Y": 18,
                      "Width": 6,
                      "Height": 9
@@ -99,6 +99,102 @@
                ],
                "KissSpriteIndex":34,
                "KissSpriteFacingRight":"False"
+            },
+            "Edd":{
+               "DisplayName":"Edd",
+               "BirthSeason":"Summer",
+               "BirthDay":28,
+               "HomeRegion":"Other",
+               "Gender":"Male",
+               "Age":"Adult",
+               "Manner":"Polite",
+               "SocialAnxiety":"Outgoing",
+               "Optimism":"Positive",
+               "CanBeRomanced":"True",
+               "IntroductionsQuest":"True",
+               "SpouseRoom": {
+                  "MapSourceRect": {
+                     "X": 30,
+                     "Y": 18,
+                     "Width": 6,
+                     "Height": 9
+                  }
+               },
+               "Home":[
+                  {
+                     "Id":"Default",
+                     "Location":"EddsWorld_Eddsworld_House",
+                     "Tile":{
+                        "X":29,
+                        "Y":20
+                     },
+                     "Direction":"down"
+                  }
+               ],
+               "Appearance":[
+                  {
+                     "Id":"Default",
+                     "Sprite":"/Characters/Edd",
+                     "Portrait":"/Portraits/Edd",
+                     "IsIslandAttire":"False"
+                  },
+                  {
+                     "Id":"Island",
+                     "Sprite":"/Characters/Edd_Beach",
+                     "Portrait":"/Portraits/Edd_Beach",
+                     "IsIslandAttire":"True"
+                  }
+               ],
+               "KissSpriteIndex":0,
+               "KissSpriteFacingRight":"True"
+            },
+            "Matt":{
+               "DisplayName":"Matt",
+               "BirthSeason":"Fall",
+               "BirthDay":14,
+               "HomeRegion":"Other",
+               "Gender":"Male",
+               "Age":"Adult",
+               "Manner":"Polite",
+               "SocialAnxiety":"Outgoing",
+               "Optimism":"Positive",
+               "CanBeRomanced":"True",
+               "IntroductionsQuest":"True",
+               "SpouseRoom": {
+                  "MapSourceRect": {
+                     "X": 36,
+                     "Y": 18,
+                     "Width": 6,
+                     "Height": 9
+                  }
+               },
+               "Home":[
+                  {
+                     "Id":"Default",
+                     "Location":"EddsWorld_Eddsworld_MattRoom",
+                     "Tile":{
+                        "X":17,
+                        "Y":11
+                     },
+                     "Direction":"down"
+                  }
+               ],
+               "Appearance":[
+                  {
+                     "Id":"Default",
+                     "Sprite":"/Characters/Matt",
+                     "Portrait":"/Portraits/Matt",
+                     "IsIslandAttire":"False"
+                  },
+                  {
+                     "Id":"Island",
+                     "Sprite":"/Characters/Matt_Beach",
+                     "Portrait":"/Portraits/Matt_Beach",
+                     "IsIslandAttire":"True"
+                  }
+               ],
+               "KissSpriteIndex":0,
+               "KissSpriteFacingRight":"True"
             }
          }
       }

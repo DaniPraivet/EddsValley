@@ -103,6 +103,68 @@
             "Tord":"Flores por todas partes... y gente actuando como si nunca hubieran visto un pétalo.$1#$b#Aunque, si me lo preguntas, hay cosas mucho más bonitas para mirar aquí.$3",
             "Tord_spouse":"No necesito flores para saber lo que quiero mirar hoy.$4#$b#Ven aquí un momento, @.$4"
          }
+      },
+      {
+         "LogName":"Edd Flower Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring24",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Edd 12 33 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters"],
+               "Value":"Edd 11 30 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Edd 16 42 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters_y2"],
+               "Value":"Edd 16 32 2",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Matt Flower Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring24",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Matt 3 33 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters"],
+               "Value":"Matt 2 30 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Matt 7 42 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters_y2"],
+               "Value":"Matt 7 32 0",
+               "Delimiter":"/"
+            }
+         ]
       }
    ]
 }

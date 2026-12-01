@@ -1,3 +1,12 @@
 {
-  "Edd_Rain": "¡Vaya día! Me gusta escuchar la lluvia desde dentro de casa.$1#$b#Podríamos aprovechar para quedarnos un rato en el sofá.$0"
+  "Changes": [
+    {
+      "LogName": "Edd - Rainy Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/rainy",
+      "Entries": {
+        "Edd_Rain": "¡Vaya día! Me gusta escuchar la lluvia desde dentro de casa.$1#$b#Podríamos aprovechar para quedarnos un rato en el sofá.$0"
+      }
+    }
+  ]
 }

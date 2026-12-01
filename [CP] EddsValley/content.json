@@ -27,6 +27,39 @@
          }
       },
       {
+         "Action":"EditMap",
+         "Target":"Maps/spouseRooms",
+         "FromFile":"maps/Tord_spouseRoom.tmx",
+         "ToArea":{
+            "X":24,
+            "Y":18,
+            "Width":6,
+            "Height":9
+         }
+      },
+      {
+         "Action":"EditMap",
+         "Target":"Maps/spouseRooms",
+         "FromFile":"maps/Edd_spouseRoom.tmx",
+         "ToArea":{
+            "X":30,
+            "Y":18,
+            "Width":6,
+            "Height":9
+         }
+      },
+      {
+         "Action":"EditMap",
+         "Target":"Maps/spouseRooms",
+         "FromFile":"maps/Matt_spouseRoom.tmx",
+         "ToArea":{
+            "X":36,
+            "Y":18,
+            "Width":6,
+            "Height":9
+         }
+      },
+      {
          "Action":"Load",
          "Target":"Maps/Town-EggFestival",
          "FromFile":"maps/Town-EggFestival.tmx"
@@ -100,11 +133,23 @@
          "Action":"EditMap",
          "Target":"EddsWorld_Eddsworld_House",
          "MapProperties":{
-            "cp_placeholder":"true"
+            "cp_placeholder":"true",
+            "Doors":"27 12 1 120 16 12 1 120 22 20 1 120 31 12 1 120"
          },
          "AddCharacters":[
             "Tom 27 6 down",
-            "Tord 18 6 down"
+            "Tord 18 6 down",
+            "Edd 29 20 down"
+         ]
+      },
+      {
+         "Action":"EditMap",
+         "Target":"EddsWorld_Eddsworld_MattRoom",
+         "MapProperties":{
+            "cp_placeholder":"true"
+         },
+         "AddCharacters":[
+            "Matt 17 11 down"
          ]
       },
       {
@@ -163,7 +208,7 @@
          "Target": "Portraits/Tom",
          "FromFile": "assets/img/tom_portrait_beach.png",
          "When": {
-            "Location": "Beach",
+            "LocationName": "Beach",
             "Season": "summer",
             "Day": "24"
          }
@@ -190,6 +235,16 @@
       "LogName": "Tom - Movie Reactions",
       "Action": "Include",
       "FromFile": "assets/dialogue/Tom_movie.json"
+      },
+      {
+      "LogName": "Tom - Rainy Dialogue",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Tom_rainy.json"
+      },
+      {
+      "LogName": "Tom - Engagement Dialogue",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Tom_engagementDialogue.json"
       },
       {
          "LogName":"Tord - NPC Sprite",
@@ -237,7 +292,7 @@
          "Target": "Portraits/Tord",
          "FromFile": "assets/img/tord_portrait_beach.png",
          "When": {
-            "Location": "Beach",
+            "LocationName": "Beach",
             "Season": "summer",
             "Day": "24"
          }
@@ -264,6 +319,184 @@
       "LogName": "Tord - Movie Reactions",
       "Action": "Include",
       "FromFile": "assets/dialogue/Tord_movie.json"
+      },
+      {
+      "LogName": "Tord - Rainy Dialogue",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Tord_rainy.json"
+      },
+      {
+      "LogName": "Tord - Engagement Dialogue",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Tord_engagementDialogue.json"
+      },
+      {
+         "LogName":"Edd - NPC Sprite",
+         "Action":"Load",
+         "Target":"Characters/Edd",
+         "FromFile":"assets/img/edd_spritesheet.png"
+      },
+      {
+         "LogName":"Edd - NPC Sprite Winter",
+         "Action":"EditImage",
+         "Target":"Characters/Edd",
+         "FromFile":"assets/img/edd_spritesheet_winter.png",
+         "When":{
+            "Season":"winter"
+         }
+      },
+      {
+         "LogName":"Edd - NPC Sprite Halloween",
+         "Action":"EditImage",
+         "Target":"Characters/Edd",
+         "FromFile":"assets/img/edd_spritesheet_halloweeen.png",
+         "When":{
+            "Season":"fall",
+            "Day":"27"
+         }
+      },
+      {
+         "LogName":"Edd - NPC Portrait",
+         "Action":"Load",
+         "Target":"Portraits/Edd",
+         "FromFile":"assets/img/edd_portrait.png"
+      },
+      {
+         "LogName":"Edd - NPC Portrait Winter",
+         "Action":"EditImage",
+         "Target":"Portraits/Edd",
+         "FromFile":"assets/img/edd_portrait_winter.png",
+         "When":{
+            "Season":"winter"
+         }
+      },
+      {
+         "LogName":"Edd - NPC Portrait Beach",
+         "Action":"EditImage",
+         "Target":"Portraits/Edd",
+         "FromFile":"assets/img/edd_portrait_beach.png",
+         "When":{
+            "LocationName":"Beach",
+            "Season":"summer",
+            "Day":"24"
+         }
+      },
+      {
+         "LogName":"Edd - Schedule",
+         "Action":"Load",
+         "Target":"Characters/schedules/Edd",
+         "FromFile":"assets/schedules/edd_schedule.json"
+      },
+      {
+         "LogName":"Edd - Dialogue",
+         "Action":"Load",
+         "Target":"Characters/dialogue/Edd",
+         "FromFile":"assets/dialogue/Edd_dialogue.json"
+      },
+      {
+         "LogName":"Edd - Marriage Dialogue",
+         "Action":"Load",
+         "Target":"Characters/Dialogue/MarriageDialogueEdd",
+         "FromFile":"assets/dialogue/Edd_marriageDialogue.json"
+      },
+      {
+      "LogName": "Edd - Movie Reactions",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Edd_movie.json"
+      },
+      {
+      "LogName": "Edd - Rainy Dialogue",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Edd_rainy.json"
+      },
+      {
+      "LogName": "Edd - Engagement Dialogue",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Edd_engagementDialogue.json"
+      },
+      {
+         "LogName":"Matt - NPC Sprite",
+         "Action":"Load",
+         "Target":"Characters/Matt",
+         "FromFile":"assets/img/matt_spritesheet.png"
+      },
+      {
+         "LogName":"Matt - NPC Sprite Winter",
+         "Action":"EditImage",
+         "Target":"Characters/Matt",
+         "FromFile":"assets/img/matt_spritesheet_winter.png",
+         "When":{
+            "Season":"winter"
+         }
+      },
+      {
+         "LogName":"Matt - NPC Sprite Halloween",
+         "Action":"EditImage",
+         "Target":"Characters/Matt",
+         "FromFile":"assets/img/matt_spritesheet_halloween.png",
+         "When":{
+            "Season":"fall",
+            "Day":"27"
+         }
+      },
+      {
+         "LogName":"Matt - NPC Portrait",
+         "Action":"Load",
+         "Target":"Portraits/Matt",
+         "FromFile":"assets/img/matt_portrait.png"
+      },
+      {
+         "LogName":"Matt - NPC Portrait Winter",
+         "Action":"EditImage",
+         "Target":"Portraits/Matt",
+         "FromFile":"assets/img/matt_portrait_winter.png",
+         "When":{
+            "Season":"winter"
+         }
+      },
+      {
+         "LogName":"Matt - NPC Portrait Beach",
+         "Action":"EditImage",
+         "Target":"Portraits/Matt",
+         "FromFile":"assets/img/matt_portrait_beach.png",
+         "When":{
+            "LocationName":"Beach",
+            "Season":"summer",
+            "Day":"24"
+         }
+      },
+      {
+         "LogName":"Matt - Schedule",
+         "Action":"Load",
+         "Target":"Characters/schedules/Matt",
+         "FromFile":"assets/schedules/matt_schedule.json"
+      },
+      {
+         "LogName":"Matt - Dialogue",
+         "Action":"Load",
+         "Target":"Characters/dialogue/Matt",
+         "FromFile":"assets/dialogue/Matt_dialogue.json"
+      },
+      {
+         "LogName":"Matt - Marriage Dialogue",
+         "Action":"Load",
+         "Target":"Characters/Dialogue/MarriageDialogueMatt",
+         "FromFile":"assets/dialogue/Matt_marriageDialogue.json"
+      },
+      {
+      "LogName": "Matt - Movie Reactions",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Matt_movie.json"
+      },
+      {
+      "LogName": "Matt - Rainy Dialogue",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Matt_rainy.json"
+      },
+      {
+      "LogName": "Matt - Engagement Dialogue",
+      "Action": "Include",
+      "FromFile": "assets/dialogue/Matt_engagementDialogue.json"
       },
       {
          "LogName":"Tord - Quest",
@@ -381,6 +614,20 @@
                "Id":"Tord",
                "Condition":null,
                "Setup":"Tord 29 69 0",
+               "Celebration":null,
+               "IgnoreUnlockConditions":false
+            },
+            "default/Attendees/Edd":{
+               "Id":"Edd",
+               "Condition":null,
+               "Setup":"Edd 31 69 0",
+               "Celebration":null,
+               "IgnoreUnlockConditions":false
+            },
+            "default/Attendees/Matt":{
+               "Id":"Matt",
+               "Condition":null,
+               "Setup":"Matt 27 69 0",
                "Celebration":null,
                "IgnoreUnlockConditions":false
             }

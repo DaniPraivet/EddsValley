@@ -1,5 +1,4 @@
 {
-<<<<<<< HEAD
     "Changes": [
         {
             "LogName": "Tom Festival of Ice",
@@ -39,61 +38,8 @@
             "Entries": {
                 "Tom": "He venido a ver las esculturas. Algunas están bastante bien hechas.$1",
                 "Tom_spouse": "No es mi tipo de festival, @.$1#$b#Quiero patinar contigo.$4"
-=======
-   "Changes":[
-      {
-         "LogName":"Tom Festival of Ice",
-         "Action":"EditData",
-         "Target":"Data/Festivals/winter8",
-         "TextOperations":[
-            {
-               "Operation":"Append",
-               "Target":[
-                  "Entries",
-                  "Set-Up_additionalCharacters"
-               ],
-               "Value":"Tom 65 43 1",
-               "Delimiter":"/"
-            },
-            {
-               "Operation":"Append",
-               "Target":[
-                  "Entries",
-                  "Main-Event_additionalCharacters"
-               ],
-               "Value":"Tom 34 25 0",
-               "Delimiter":"/"
-            },
-            {
-               "Operation":"Append",
-               "Target":[
-                  "Entries",
-                  "Set-Up_additionalCharacters_y2"
-               ],
-               "Value":"Tom 63 23 1",
-               "Delimiter":"/"
-            },
-            {
-               "Operation":"Append",
-               "Target":[
-                  "Entries",
-                  "Main-Event_additionalCharacters_y2"
-               ],
-               "Value":"Tom 87 40 0",
-               "Delimiter":"/"
->>>>>>> 09287eacc85d67eb62ccca201c5664994b7ddefb
             }
-         ]
-      },
-      {
-         "LogName":"Tom Festival of Ice Dialogue",
-         "Action":"EditData",
-         "Target":"Data/Festivals/winter8",
-         "Entries":{
-            "Tom":"Todo esto del hielo me pone nervioso.$0#$b#Frío, gente gritando, y alguien seguro se va a caer.$1#$b#No sé cómo lo disfrutan tanto.$1",
-            "Tom_spouse":"No es mi tipo de festival, @.$1#$b#Quiero patinar contigo.$4"
-         }
-      },
+        },
       {
          "LogName":"Tord Festival of Ice",
          "Action":"EditData",
@@ -145,6 +91,68 @@
             "Tord":"El hielo aguanta más peso del que la gente cree.$1#$b#Aunque no pienso patinar solo para demostrarlo.$3",
             "Tord_spouse":"Si te resbalas, no pienso cargarte hasta casa.$3#$b#...Vale, sí lo haría. Pero no se lo digas a nadie.$4"
          }
+      },
+      {
+         "LogName":"Edd Festival of Ice",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter8",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Edd 73 43 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Main-Event_additionalCharacters"],
+               "Value":"Edd 42 25 0",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Edd 71 23 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Main-Event_additionalCharacters_y2"],
+               "Value":"Edd 83 40 0",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Matt Festival of Ice",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter8",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Matt 61 43 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Main-Event_additionalCharacters"],
+               "Value":"Matt 30 25 2",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Matt 59 23 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Main-Event_additionalCharacters_y2"],
+               "Value":"Matt 95 40 2",
+               "Delimiter":"/"
+            }
+         ]
       }
    ]
 }

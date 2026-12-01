@@ -103,6 +103,68 @@
             "Tord":"Buscar huevos escondidos por el pueblo...$1#$b#Vaya idea más absurda para pasar un día.$0#$b#Aunque no voy a decir que no si veo alguno interesante antes que Matt.$1",
             "Tord_spouse":"Podríamos hacer una competencia aparte, solo entre nosotros.$1#$b#Sin niños, sin normas.$4"
          }
+      },
+      {
+         "LogName":"Edd Egg Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring13",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Edd 26 58 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters"],
+               "Value":"Edd 44 63 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Edd 24 78 3",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters_y2"],
+               "Value":"Edd 16 72 3",
+               "Delimiter":"/"
+            }
+         ]
+      },
+      {
+         "LogName":"Matt Egg Festival",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring13",
+         "TextOperations":[
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters"],
+               "Value":"Matt 14 59 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters"],
+               "Value":"Matt 32 64 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","Set-Up_additionalCharacters_y2"],
+               "Value":"Matt 36 79 1",
+               "Delimiter":"/"
+            },
+            {
+               "Operation":"Append",
+               "Target":["Entries","MainEvent_additionalCharacters_y2"],
+               "Value":"Matt 28 73 1",
+               "Delimiter":"/"
+            }
+         ]
       }
    ]
 }

@@ -4,7 +4,7 @@
       "Action": "EditData",
       "Target": "Data/MoviesReactions",
       "Entries": {
-        "Tom": {
+        "Matt": {
           "NPCName": "Matt",
           "Reactions": [
             {

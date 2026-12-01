@@ -80,6 +80,68 @@
                 "Tord": "La mejor noche del año.$1#$b#Esos esqueletos caminan solos…$0#$b#Me encantaría abrir uno para ver cómo funciona.$1#$b#Por ciencia, claro.$0",
                 "Tord_spouse": "¿Miedo? No me lo creo, @.$0#$b#Pero si fingir que lo tienes te acerca a mí, adelante.$4#$b#Soy un caballero… a veces.$1"
             }
+        },
+        {
+            "LogName": "Edd Spirit's Eve",
+            "Action": "EditData",
+            "Target": "Data/Festivals/fall27",
+            "TextOperations": [
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "Set-Up_additionalCharacters"],
+                    "Value": "Edd 36 22 2 Disfraz_Edd",
+                    "Delimiter": "/"
+                },
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "MainEvent_additionalCharacters"],
+                    "Value": "Edd 29 61 2 Disfraz_Edd",
+                    "Delimiter": "/"
+                },
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "Set-Up_additionalCharacters_y2"],
+                    "Value": "Edd 23 25 2 Disfraz_Edd",
+                    "Delimiter": "/"
+                },
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "MainEvent_additionalCharacters_y2"],
+                    "Value": "Edd 33 66 2 Disfraz_Edd",
+                    "Delimiter": "/"
+                }
+            ]
+        },
+        {
+            "LogName": "Matt Spirit's Eve",
+            "Action": "EditData",
+            "Target": "Data/Festivals/fall27",
+            "TextOperations": [
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "Set-Up_additionalCharacters"],
+                    "Value": "Matt 31 21 2 Disfraz_Matt",
+                    "Delimiter": "/"
+                },
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "MainEvent_additionalCharacters"],
+                    "Value": "Matt 23 61 2 Disfraz_Matt",
+                    "Delimiter": "/"
+                },
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "Set-Up_additionalCharacters_y2"],
+                    "Value": "Matt 17 25 2 Disfraz_Matt",
+                    "Delimiter": "/"
+                },
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "MainEvent_additionalCharacters_y2"],
+                    "Value": "Matt 39 66 2 Disfraz_Matt",
+                    "Delimiter": "/"
+                }
+            ]
         }
     ]
 }

@@ -1,4 +1,13 @@
 {
-  "Tord0": "Esto es real, ¿no?$0#$b#No me creo que me vaya a casar.$1",
-  "Tord1": "Nunca supe que pensar del matrimonio.$0#$b#Pero ya es hora de que me decida.$1"
+  "Changes": [
+    {
+      "LogName": "Tord - Engagement Dialogue",
+      "Action": "EditData",
+      "Target": "Data/EngagementDialogue",
+      "Entries": {
+        "Tord0": "Esto es real, ¿no?$0#$b#No me creo que me vaya a casar.$1",
+        "Tord1": "Nunca supe que pensar del matrimonio.$0#$b#Pero ya es hora de que me decida.$1"
+      }
+    }
+  ]
 }

@@ -1,4 +1,13 @@
 {
-  "Tom0": "Esto es real, ¿no?$0#$b#O sea… voy a ser tu esposo.$1#$b#Raro, pero en el buen sentido.$4",
-  "Tom1": "Supongo que debería ir acostumbrándome a esto.$0#$b#Casa, matrimonio, rutina... ¿Sera como en las peliculas?$1"
+  "Changes": [
+    {
+      "LogName": "Tom - Engagement Dialogue",
+      "Action": "EditData",
+      "Target": "Data/EngagementDialogue",
+      "Entries": {
+        "Tom0": "Esto es real, ¿no?$0#$b#O sea… voy a ser tu esposo.$1#$b#Raro, pero en el buen sentido.$4",
+        "Tom1": "Supongo que debería ir acostumbrándome a esto.$0#$b#Casa, matrimonio, rutina... ¿Sera como en las peliculas?$1"
+      }
+    }
+  ]
 }
