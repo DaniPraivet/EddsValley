@@ -185,6 +185,186 @@
                 "Tord": "Último día.$0#$b#Compro lo que me falta antes de que cierren.$1#$b#Y luego me fumo uno tranquilo cerca del mar, sin que Edd me dé la lata con el humo.$3",
                 "Tord_spouse": "Se acaba el mercado.$0#$b#Pero la noche no.$4#$b#Anda, @, que nos queda todo el camino de vuelta a casa.$1"
             }
+        },
+        {
+            "LogName": "Edd Desert Festival Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring15",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd Desert Festival 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring16",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd Desert Festival 3 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring17",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd Trout Derby Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/summer20",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd Trout Derby 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/summer21",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd SquidFest Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter12",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd SquidFest 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter13",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd Night Market Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter15",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd Night Market 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter16",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Edd Night Market 3 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter17",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt Desert Festival Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring15",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt Desert Festival 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring16",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt Desert Festival 3 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring17",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt Trout Derby Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/summer20",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt Trout Derby 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/summer21",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt SquidFest Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter12",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt SquidFest 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter13",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt Night Market Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter15",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt Night Market 2 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter16",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
+        },
+        {
+            "LogName": "Matt Night Market 3 Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/winter17",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
         }
     ]
 }

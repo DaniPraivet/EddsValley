@@ -136,6 +136,15 @@
          ]
       },
       {
+         "LogName":"Edd Dance of the Moonlight Jellies Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer28",
+         "Entries":{
+            "Edd":"WIP",
+            "Edd_spouse":"WIP"
+         }
+      },
+      {
          "LogName":"Matt Dance of the Moonlight Jellies",
          "Action":"EditData",
          "Target":"Data/Festivals/summer28",
@@ -165,6 +174,15 @@
                "Delimiter":"/"
             }
          ]
+      },
+      {
+         "LogName":"Matt Dance of the Moonlight Jellies Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer28",
+         "Entries":{
+            "Matt":"WIP",
+            "Matt_spouse":"WIP"
+         }
       }
    ]
 }

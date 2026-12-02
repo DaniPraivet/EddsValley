@@ -119,6 +119,15 @@
          ]
       },
       {
+         "LogName":"Edd Feast of the Winter Star Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter25",
+         "Entries":{
+            "Edd":"WIP",
+            "Edd_spouse":"WIP"
+         }
+      },
+      {
          "LogName":"Matt Feast of the Winter Star",
          "Action":"EditData",
          "Target":"Data/Festivals/winter25",
@@ -148,6 +157,15 @@
                "Delimiter":"/"
             }
          ]
+      },
+      {
+         "LogName":"Matt Feast of the Winter Star Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter25",
+         "Entries":{
+            "Matt":"WIP",
+            "Matt_spouse":"WIP"
+         }
       }
    ]
 }

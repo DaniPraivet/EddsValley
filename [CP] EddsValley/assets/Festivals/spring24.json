@@ -136,6 +136,15 @@
          ]
       },
       {
+         "LogName":"Edd Flower Festival Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring24",
+         "Entries":{
+            "Edd":"WIP",
+            "Edd_spouse":"WIP"
+         }
+      },
+      {
          "LogName":"Matt Flower Festival",
          "Action":"EditData",
          "Target":"Data/Festivals/spring24",
@@ -165,6 +174,15 @@
                "Delimiter":"/"
             }
          ]
+      },
+      {
+         "LogName":"Matt Flower Festival Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/spring24",
+         "Entries":{
+            "Matt":"WIP",
+            "Matt_spouse":"WIP"
+         }
       }
    ]
 }

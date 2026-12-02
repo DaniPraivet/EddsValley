@@ -124,6 +124,15 @@
          ]
       },
       {
+         "LogName":"Edd Festival of Ice Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter8",
+         "Entries":{
+            "Edd":"WIP",
+            "Edd_spouse":"WIP"
+         }
+      },
+      {
          "LogName":"Matt Festival of Ice",
          "Action":"EditData",
          "Target":"Data/Festivals/winter8",
@@ -153,6 +162,15 @@
                "Delimiter":"/"
             }
          ]
+      },
+      {
+         "LogName":"Matt Festival of Ice Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/winter8",
+         "Entries":{
+            "Matt":"WIP",
+            "Matt_spouse":"WIP"
+         }
       }
    ]
 }

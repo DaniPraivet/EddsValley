@@ -113,6 +113,15 @@
             ]
         },
         {
+            "LogName": "Edd Spirit's Eve Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/fall27",
+            "Entries": {
+                "Edd": "WIP",
+                "Edd_spouse": "WIP"
+            }
+        },
+        {
             "LogName": "Matt Spirit's Eve",
             "Action": "EditData",
             "Target": "Data/Festivals/fall27",
@@ -142,6 +151,15 @@
                     "Delimiter": "/"
                 }
             ]
+        },
+        {
+            "LogName": "Matt Spirit's Eve Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/fall27",
+            "Entries": {
+                "Matt": "WIP",
+                "Matt_spouse": "WIP"
+            }
         }
     ]
 }

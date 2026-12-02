@@ -124,6 +124,15 @@
          ]
       },
       {
+         "LogName":"Edd Luau Festival Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer11",
+         "Entries":{
+            "Edd":"WIP",
+            "Edd_spouse":"WIP"
+         }
+      },
+      {
          "LogName":"Matt Luau Festival",
          "Action":"EditData",
          "Target":"Data/Festivals/summer11",
@@ -153,6 +162,15 @@
                "Delimiter":"/"
             }
          ]
+      },
+      {
+         "LogName":"Matt Luau Festival Dialogue",
+         "Action":"EditData",
+         "Target":"Data/Festivals/summer11",
+         "Entries":{
+            "Matt":"WIP",
+            "Matt_spouse":"WIP"
+         }
       }
    ]
 }
